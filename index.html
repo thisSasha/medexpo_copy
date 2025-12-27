@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://kit.fontawesome.com/2c09f7fb88.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedExpo Genetic Tests</title>
+</head>
+
+<body>
+    <nav
+        class="navbar bg-bg z-[60] fixed top-0 left-0 right-0 adaptive-flex items-center px-8 shadow-[0_4px_8px_-4px_rgba(0,0,0,0.1)] py-4 justify-between">
+
+        <img src="./assets/img/logo.png" class="w-[16%] hidden md:block">
+
+        <div class="hidden md:flex items-center gap-2">
+            <div
+                class="navbar__links flex gap-6 [&>*]:text-xl [&>a:hover]:text-accent [&>p:hover]:text-accent [&>*]:duration-300 [&>*]:transition [&>*]:font-medium">
+                <a class="navbar__link" href="./">Home</a>
+
+                <p class="navbar__link" data-open-context="products">Products</p>
+
+                <div data-context="products" class="absolute bg-bg text-xl transition duration-500 scale-y-0 origin-top top-[101%] flex flex-col font-medium
+                    [&>*]:transition
+                    [&>*]:duration-300
+                    [&>*:hover]:text-accent
+                    pl-4 py-12 pr-8 shadow-[0_4px_8px_-4px_rgba(0,0,0,0.5)]">
+                    <a href="./genetic-tests/trichotest/"><span>TrichoTest hair loss test</span></a>
+                    <a href="./genetic-tests/nutrigen"><span>NutriGen weight management</span></a>
+                    <a href="./genetic-tests/telotest"><span>TeloTest anti-aging</span></a>
+                    <a href="./genetic-tests/acnetest"><span>AcneTest acne treatment</span></a>
+                    <a href="./genetic-tests/fillertest"><span>FillerTest for filler risks</span></a>
+                    <a href="./genetic-tests/sporttest-genetic-sports-skills"><span>SportTest genetic sports
+                            skills</span></a>
+                </div>
+
+                <a class="navbar__link" href="./how-it-works">How it works?</a>
+                <a class="navbar__link" href="./become-a-partner/">Become a Partner</a>
+                <a class="navbar__link" href="./about-us">About Us</a>
+                <a class="navbar__link" href="./news">News</a>
+                <a class="navbar__link" href="./contact-us">Contact</a>
+            </div>
+
+            <div class="group relative rounded-lg border-[1px] border-accent">
+                <div class="rounded-lg py-1 px-2">
+                    <img src="./assets/img/icons/en.png">
+                </div>
+
+                <div class="absolute top-full left-0 mt-1 flex flex-col gap-2 
+                  opacity-0 pointer-events-none
+                  group-hover:opacity-100 group-hover:pointer-events-auto
+                  transition duration-300 z-50
+                  rounded-lg border border-accent p-2 bg-white">
+                    <img src="./assets/img/icons/ru.png" class="w-6 h-6">
+                    <img src="./assets/img/icons/lv.png" class="w-6 h-6">
+                </div>
+            </div>
+        </div>
+
+        <div class="md:hidden w-full flex items-center justify-between px-2">
+            <img src="./assets/img/logo.png" class="w-32">
+
+            <div class="flex items-center gap-3">
+                <button type="button" class="p-1" data-lang="ru">
+                    <img src="./assets/img/icons/ru.png" class="w-6 h-6">
+                </button>
+                <button type="button" class="p-1" data-lang="lv">
+                    <img src="./assets/img/icons/lv.png" class="w-6 h-6">
+                </button>
+
+                <button type="button" class="p-2" data-mobile-nav-toggle aria-expanded="false"
+                    aria-controls="mobileNavPanel">
+                    <span class="block w-6 h-[2px] bg-fg"></span>
+                    <span class="block w-6 h-[2px] bg-fg mt-1.5"></span>
+                    <span class="block w-6 h-[2px] bg-fg mt-1.5"></span>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileNavPanel" data-mobile-nav-panel class="md:hidden absolute top-full right-4 mt-2 w-[92vw] max-w-sm
+           border border-accent bg-white shadow-lg
+           opacity-0 -translate-y-2 pointer-events-none
+           transition duration-300 z-[70]">
+            <div class="p-3 flex flex-col gap-1" data-mobile-nav-list></div>
+        </div>
+
+        <div class="w-full left-0 absolute bottom-0 h-1">
+            <div class="absolute navbar__line origin-left transition duration-500 w-px ease-out h-full bg-accent"></div>
+        </div>
+    </nav>
+
+    <header class="header w-full h-[100vh] bg-center bg-cover bg-fixed bg-[url(./assets/img/index/header/bg.png)]">
+        <div class="page-container md:grid flex flex-col justify-center gap-20 md:gap-0 md:grid-cols-2 w-full h-full items-center">
+            <div class="space-y-6">
+                <h1 class="text-5xl md:text-7xl">
+                    Life-changing <br>
+                    <span class="font-medium">genetic testing</span>
+                </h1>
+                <p class="text-2xl font-light">Genetic testing – finds changes in genes that can cause health problems.
+                </p>
+                <a href="./how-it-works"
+                    class="w-fit block !mt-8 bg-bg text-accent rounded-full uppercase group border border-accent px-6 py-2 font-medium">
+                    Learn more
+                    <i class="fas fa-chevron-right transition duration-300 group-hover:scale-[1.5]"></i>
+                </a>
+            </div>
+            <img src="./assets/img/index/header/img.png">
+        </div>
+    </header>
+    <section class="difference bg-center bg-cover bg-[url(./assets/img/index/difference/bg.png)] w-full py-20 text-bg">
+        <div class="page-container flex flex-col gap-12 items-center justify-center">
+            <h2 class="md:max-w-[60%] text-center text-2xl md:text-5xl font-medium">What is the difference between <br> a genetic test
+                and a genomic test?</h2>
+            <p class="text-center text-xl font-normal">Genetic tests look at one or a few genes at a time. Genomic tests
+                can look at hundreds or thousands of
+                genes at a time, yielding much more information that can be used to inform care</p>
+            <a href="./how-it-works"
+                class="w-fit block bg-bg text-accent rounded-lg uppercase group px-6 py-2 font-medium">
+                Learn more
+                <i class="fas fa-chevron-right transition duration-300 group-hover:rotate-180 transform"></i>
+            </a>
+        </div>
+    </section>
+
+    <section class="section-py">
+        <div class="page-container space-y-16">
+            <h2 class="text-center text-2xl md:text-4xl font-medium">A single patient. A personalized treatment. <br> Guided by
+                their unique DNA.</h2>
+            <iframe class="w-full aspect-video" frameborder="0" allowfullscreen=""
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" title="Fagron Genomics - All 5 Genetic Tests"
+                src="https://www.youtube.com/embed/nQHbMnUt6RQ?controls=1&amp;rel=0&amp;playsinline=0&amp;modestbranding=0&amp;autoplay=0&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fwww.medexpo.lv&amp;widgetid=1&amp;forigin=https%3A%2F%2Fwww.medexpo.lv%2Fen%2F&amp;aoriginsup=1&amp;gporigin=https%3A%2F%2Fwww.medexpo.lv%2Fen%2F&amp;vf=1">
+            </iframe>
+        </div>
+    </section>
+
+    <section class="section-py">
+        <div class="page-container adaptive-flex items-center">
+            <img class="w-[50%]" src="./assets/img/index/sections/1-img.png">
+            <div class="space-y-4">
+                <h2 class="text-5xl">How has the field of <span class="font-medium">genetics revolutionized</span>
+                    healthcare?</h2>
+                <p class="font-normal text-lg">
+                    Our genetic makeup is as distinct as our individual personalities, playing a critical role in
+                    determining the various needs and abilities of our bodies. Gaining insight into one’s genetic
+                    profile can empower individuals and their healthcare professionals to tailor treatments more
+                    precisely, thereby enhancing the efficacy of therapeutic interventions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-py">
+        <div class="page-container adaptive-flex items-center">
+            <img class="w-[50%] md:order-2" src="./assets/img/index/sections/2-img.png">
+            <div class="space-y-4">
+                <h2 class="text-5xl">Fagron Genomics is dedicated to empowering healthcare experts to make superior and
+                    well-informed choices.</h2>
+                <p class="font-normal text-lg">
+                    We offer top-tier genetic analysis and suggest tailored treatment prescriptions, ensuring the right
+                    active components and dosages, whether oral, topical, or injectable/mesotherapy.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-py">
+        <div class="page-container adaptive-flex items-center">
+            <img class="w-[50%]" src="./assets/img/index/sections/3-img.png">
+            <div class="space-y-4">
+                <h2 class="text-5xl">Where others see data we see answers</h2>
+                <p class="font-normal text-lg">
+                    We offer complete genomic testing and genomic diagnostics to patients and medical professionals in
+                    partnership with Fagron Genomics.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="trichotest section-py md:py-0 border-b border-accent shadow-[0_-4px_8px_0px_rgba(255,0,0,0.1)]">
+        <div class="page-container adaptive-flex items-center">
+            <div class="space-y-4">
+                <h2 class="text-5xl">TrichoTest™</h2>
+                <p class="font-normal text-lg">
+                    We offer the newest most advanced development in the medical treatment of hair loss – TrichoTest™.
+
+                    TrichoTest™ is a genetic test performed on a patient’s own DNA that analyzes 13 genes and 48 genetic
+                    variations related to alopecia, whether due to male/female pattern androgenic hair loss, alopecia
+                    areata, telogen effluvium, or certain forms of scarring alopecia.
+                </p>
+                <a href="./genetic-tests/trichotest/"
+                    class="w-fit block bg-accent text-bg rounded-lg hover:scale-[1.05] transition duration-400 uppercase group px-6 py-2 font-medium">
+                    Read more
+                    <i class="fas fa-chevron-right transform transition duration-300 group-hover:translate-x-1/2"></i>
+                </a>
+            </div>
+            <img class="w-[50%]" src="./assets/img/tests/trichotest.png">
+        </div>
+    </section>
+
+    <section class="section-py">
+        <div class="page-container gap-[20px_32px] grid md:grid-cols-2 grid-cols-1">
+            <div
+                class="rounded-xl adaptive-flex px-1 py-8 transition transform duration-300 md:hover:scale-[1.05] hover:shadow-[0_0_20px_rgba(255,0,0,0.3)] shadow-[0_0_20px_-2px_rgba(255,0,0,0.2)]">
+                <img src="./assets/img/tests/nutrigen.png" class="w-[50%] object-contain">
+                <div class="flex flex-col gap-4 h-full">
+                    <h3 class="text-2xl">NutriGen</h3>
+                    <p>NutriGen™ is an innovative genetic test that allows the development of a personalized diet plan
+                        for the purpose of weight regulation, taking into account genetic factors.</p>
+                    <a href="./genetic-tests/nutrigen/"
+                        class="w-fit mt-auto block bg-accent text-bg rounded-lg hover:scale-[1.05] transition duration-400 uppercase group px-6 py-2 font-medium">
+                        Read more
+                        <i
+                            class="fas fa-chevron-right transform transition duration-300 group-hover:translate-x-1/2"></i>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="rounded-xl adaptive-flex px-1 py-8 transition transform duration-300 md:hover:scale-[1.05] hover:shadow-[0_0_20px_rgba(255,0,0,0.3)] shadow-[0_0_20px_-2px_rgba(255,0,0,0.2)]">
+                <img src="./assets/img/tests/telotest.png" class="w-[50%] p-4 object-contain">
+                <div class="flex flex-col gap-4 h-full">
+                    <h3 class="text-2xl">TeloTest</h3>
+                    <p>Our genetic assessment delivers precise insights into the length of your telomeres, enabling you
+                        to estimate the biological age of your cells and make informed decisions for better health.
+                    </p>
+                    <a href="./genetic-tests/telotest/"
+                        class="w-fit mt-auto block bg-accent text-bg rounded-lg hover:scale-[1.05] transition duration-400 uppercase group px-6 py-2 font-medium">
+                        Read more
+                        <i
+                            class="fas fa-chevron-right transform transition duration-300 group-hover:translate-x-1/2"></i>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="rounded-xl adaptive-flex px-1 py-8 transition transform duration-300 md:hover:scale-[1.05] hover:shadow-[0_0_20px_rgba(255,0,0,0.3)] shadow-[0_0_20px_-2px_rgba(255,0,0,0.2)]">
+                <img src="./assets/img/tests/acnetest.png" class="w-[50%] object-contain">
+                <div class="flex flex-col gap-4 h-full">
+                    <h3 class="text-2xl">AcneTest</h3>
+                    <p>AcneTest is a pharmacogenomics-centered test intended to guide and personalize the treatment of
+                        acne by combining genetic data with relevant patient anamnesis through an advanced algorithm.
+                    </p>
+                    <a href="./genetic-tests/acnetest/"
+                        class="w-fit mt-auto block bg-accent text-bg rounded-lg hover:scale-[1.05] transition duration-400 uppercase group px-6 py-2 font-medium">
+                        Read more
+                        <i
+                            class="fas fa-chevron-right transform transition duration-300 group-hover:translate-x-1/2"></i>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="rounded-xl adaptive-flex px-1 py-8 transition transform duration-300 md:hover:scale-[1.05] hover:shadow-[0_0_20px_rgba(255,0,0,0.3)] shadow-[0_0_20px_-2px_rgba(255,0,0,0.2)]">
+                <img src="./assets/img/tests/fillertest.png" class="w-[50%] object-contain">
+                <div class="flex flex-col gap-4 h-full">
+                    <h3 class="text-2xl">FillerTest</h3>
+                    <p>The test shows whether you have a genetic predisposition to serious complications after filler
+                        treatment.
+                    </p>
+                    <a href="./genetic-tests/fillertest/"
+                        class="w-fit mt-auto block bg-accent text-bg rounded-lg hover:scale-[1.05] transition duration-400 uppercase group px-6 py-2 font-medium">
+                        Read more
+                        <i
+                            class="fas fa-chevron-right transform transition duration-300 group-hover:translate-x-1/2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="get-in-touch bg-[url(./assets/img/get-in-touch-bg.png)] section-py">
+        <div class="page-container">
+            <h2 class="text-5xl font-medium text-center">Have a question? Get in touch today!</h2>
+            <form class="mt-12 flex flex-col gap-4 items-center">
+                <input type="text" required placeholder="Name*">
+                <input type="tel" required placeholder="Phone*">
+                <input type="mail" required placeholder="E-mail*">
+                <textarea placeholder="Message" required rows="4"></textarea>
+                <button
+                    class="w-fit mx-auto overflow-hidden flex items-stretch bg-accent text-bg rounded-md hover:bg-[#E6352B] transition duration-400 uppercase group font-medium">
+                    <span class="text-lg pl-6 pr-6 py-3">Send</span>
+                    <div class="h-full pr-6 pl-6 py-3 bg-[#E6352B]">
+                        <i
+                            class="fas fa-chevron-right text-lg transform transition duration-300 group-hover:translate-x-1/2"></i>
+                    </div>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section class="section-py relative bg-[url(./assets/img/benefits.png)] bg-center bg-cover text-bg">
+        <div class="absolute inset-0 bg-[rgba(255,0,0,0.5)] z-[1]"></div>
+        <div class="page-container relative z-[2] [&>*]:text-center flex flex-col gap-8 items-center">
+            <h2 class="text-4xl font-medium">What are the benefits of genetic testing?</h2>
+            <p class="text-xl md:max-w-[80%]">Getting a genetic test can help people make better choices when it comes
+                to their health. Learn how
+                genetic testing can benefit you.</p>
+            <div class="mt-8 adaptive-flex md:w-[70%] items-center justify-between">
+                <p class="font-medium text-2xl">If you want to become our partner, get in touch with us!</p>
+                <a href="./contact-us"
+                    class="w-fit mt-auto block bg-bg text-accent rounded-lg hover:scale-[1.05] transition duration-400 uppercase group px-6 py-2 font-medium">
+                    Contact us
+                    <i class="fas fa-chevron-right transform transition duration-300 group-hover:translate-x-1/2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer section-py bg-fg flex flex-col gap-[52px] text-bg">
+        <div class="page-container">
+            <div class="flex flex-wrap justify-around">
+                <img src="./assets/img/logo.png" class="md:w-[20%] w-[80%] h-fit">
+                <div class="flex flex-col gap-1">
+                    <h2 class="text-xl mb-4 font-medium">Information</h2>
+                    <p>Medexpo SIA</p>
+                    <p>Reg.no. 51203050191</p>
+                    <p>Republikas laukums 3-12</p>
+                    <p>Riga LV-1010, Latvia</p>
+                    <a href="tel:37126777776">Tel.: +371 26777776</a>
+                    <a href="mailto:info@medexpo.lv">Email: info@medexpo.lv</a>
+
+                </div>
+                <div class="flex flex-col gap-1">
+                    <h2 class="text-xl mb-4 font-medium">Quick links</h2>
+                    <a href="./about-us/">About Us</a>
+                    <a href="./become-a-partner/#products">Products</a>
+                    <a href="./privacy-policy/">Privacy Policy</a>
+                    <a href="./terms-and-conditions/">Terms and Conditions</a>
+                </div>
+            </div>
+        </div>
+        <div class="w-full h-px bg-[rgb(120,120,120)]"></div>
+        <div class="page-container adaptive-flex justify-between">
+            <p>© Copyright 2025 Medexpo. All rights reserved. </p>
+            <p>Developed by <a class="underline" href="https://thisSasha.github.io">thisDevSasha</a></p>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

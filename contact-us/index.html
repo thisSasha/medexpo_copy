@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://kit.fontawesome.com/2c09f7fb88.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- <link rel="stylesheet" href="../assets/css/.css"> -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedExpo Genetic Tests</title>
+</head>
+
+<body>
+    <nav
+        class="navbar bg-bg z-[60] fixed top-0 left-0 right-0 adaptive-flex items-center px-8 shadow-[0_4px_8px_-4px_rgba(0,0,0,0.1)] py-4 justify-between">
+
+        <img src="../assets/img/logo.png" class="w-[16%] hidden md:block">
+
+        <div class="hidden md:flex items-center gap-2">
+            <div
+                class="navbar__links flex gap-6 [&>*]:text-xl [&>a:hover]:text-accent [&>p:hover]:text-accent [&>*]:duration-300 [&>*]:transition [&>*]:font-medium">
+                <a class="navbar__link" href="../">Home</a>
+
+                <p class="navbar__link" data-open-context="products">Products</p>
+
+                <div data-context="products" class="absolute bg-bg text-xl transition duration-500 scale-y-0 origin-top top-[101%] flex flex-col font-medium
+                    [&>*]:transition
+                    [&>*]:duration-300
+                    [&>*:hover]:text-accent
+                    pl-4 py-12 pr-8 shadow-[0_4px_8px_-4px_rgba(0,0,0,0.5)]">
+                    <a href="../genetic-tests/trichotest/"><span>TrichoTest hair loss test</span></a>
+                    <a href="../genetic-tests/nutrigen"><span>NutriGen weight management</span></a>
+                    <a href="../genetic-tests/telotest"><span>TeloTest anti-aging</span></a>
+                    <a href="../genetic-tests/acnetest"><span>AcneTest acne treatment</span></a>
+                    <a href="../genetic-tests/fillertest"><span>FillerTest for filler risks</span></a>
+                    <a href="../genetic-tests/sporttest-genetic-sports-skills"><span>SportTest genetic sports
+                            skills</span></a>
+                </div>
+
+                <a class="navbar__link" href="../how-it-works">How it works?</a>
+                <a class="navbar__link" href="../become-a-partner/">Become a Partner</a>
+                <a class="navbar__link" href="../about-us">About Us</a>
+                <a class="navbar__link" href="../news">News</a>
+                <a class="navbar__link" href="../contact-us">Contact</a>
+            </div>
+
+            <div class="group relative rounded-lg border-[1px] border-accent">
+                <div class="rounded-lg py-1 px-2">
+                    <img src="../assets/img/icons/en.png">
+                </div>
+
+                <div class="absolute top-full left-0 mt-1 flex flex-col gap-2 
+                  opacity-0 pointer-events-none
+                  group-hover:opacity-100 group-hover:pointer-events-auto
+                  transition duration-300 z-50
+                  rounded-lg border border-accent p-2 bg-white">
+                    <img src="../assets/img/icons/ru.png" class="w-6 h-6">
+                    <img src="../assets/img/icons/lv.png" class="w-6 h-6">
+                </div>
+            </div>
+        </div>
+
+        <div class="md:hidden w-full flex items-center justify-between px-2">
+            <img src="../assets/img/logo.png" class="w-32">
+
+            <div class="flex items-center gap-3">
+                <button type="button" class="p-1" data-lang="ru">
+                    <img src="../assets/img/icons/ru.png" class="w-6 h-6">
+                </button>
+                <button type="button" class="p-1" data-lang="lv">
+                    <img src="../assets/img/icons/lv.png" class="w-6 h-6">
+                </button>
+
+                <button type="button" class="p-2" data-mobile-nav-toggle aria-expanded="false"
+                    aria-controls="mobileNavPanel">
+                    <span class="block w-6 h-[2px] bg-fg"></span>
+                    <span class="block w-6 h-[2px] bg-fg mt-1.5"></span>
+                    <span class="block w-6 h-[2px] bg-fg mt-1.5"></span>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileNavPanel" data-mobile-nav-panel class="md:hidden absolute top-full right-4 mt-2 w-[92vw] max-w-sm
+           border border-accent bg-white shadow-lg
+           opacity-0 -translate-y-2 pointer-events-none
+           transition duration-300 z-[70]">
+            <div class="p-3 flex flex-col gap-1" data-mobile-nav-list></div>
+        </div>
+
+        <div class="w-full left-0 absolute bottom-0 h-1">
+            <div class="absolute navbar__line origin-left transition duration-500 w-px ease-out h-full bg-accent"></div>
+        </div>
+    </nav>
+
+
+    <div
+        class="empy opacity-0 z-[60] adaptive-flex items-center px-8 shadow-[0_4px_8px_-4px_rgba(0,0,0,0.1)] py-4 justify-between">
+
+        <img src="../../assets/img/logo.png" class="w-[16%] hidden md:block">
+
+        <div class="hidden md:flex items-center gap-2">
+            <div
+                class="navbar__links flex gap-6 [&>*]:text-xl [&>a:hover]:text-accent [&>p:hover]:text-accent [&>*]:duration-300 [&>*]:transition [&>*]:font-medium">
+                <a class="navbar__link" href="../../">Home</a>
+
+                <p class="navbar__link" data-open-context="products">Products</p>
+
+                <div data-context="products" class="absolute bg-bg text-xl transition duration-500 scale-y-0 origin-top top-[101%] flex flex-col font-medium
+                    [&>*]:transition
+                    [&>*]:duration-300
+                    [&>*:hover]:text-accent
+                    pl-4 py-12 pr-8 shadow-[0_4px_8px_-4px_rgba(0,0,0,0.5)]">
+                    <a href="../../genetic-tests/trichotest/"><span>TrichoTest hair loss test</span></a>
+                    <a href="../../genetic-tests/nutrigen"><span>NutriGen weight management</span></a>
+                    <a href="../../genetic-tests/telotest"><span>TeloTest anti-aging</span></a>
+                    <a href="../../genetic-tests/acnetest"><span>AcneTest acne treatment</span></a>
+                    <a href="../../genetic-tests/fillertest"><span>FillerTest for filler risks</span></a>
+                    <a href="../../genetic-tests/sporttest-genetic-sports-skills"><span>SportTest genetic sports
+                            skills</span></a>
+                </div>
+
+                <a class="navbar__link" href="../../how-it-works">How it works?</a>
+                <a class="navbar__link" href="../../become-a-partner/">Become a Partner</a>
+                <a class="navbar__link" href="../../about-us">About Us</a>
+                <a class="navbar__link" href="../../news">News</a>
+                <a class="navbar__link" href="../../contact-us">Contact</a>
+            </div>
+
+            <div class="group relative rounded-lg border-[1px] border-accent">
+                <div class="rounded-lg py-1 px-2">
+                    <img src="../../assets/img/icons/en.png">
+                </div>
+
+                <div class="absolute top-full left-0 mt-1 flex flex-col gap-2 
+                  opacity-0 pointer-events-none
+                  group-hover:opacity-100 group-hover:pointer-events-auto
+                  transition duration-300 z-50
+                  rounded-lg border border-accent p-2 bg-white">
+                    <img src="../../assets/img/icons/ru.png" class="w-6 h-6">
+                    <img src="../../assets/img/icons/lv.png" class="w-6 h-6">
+                </div>
+            </div>
+        </div>
+
+        <div class="md:hidden w-full flex items-center justify-between px-2">
+            <img src="../../assets/img/logo.png" class="w-32">
+
+            <div class="flex items-center gap-3">
+                <button type="button" class="p-1" data-lang="ru">
+                    <img src="../../assets/img/icons/ru.png" class="w-6 h-6">
+                </button>
+                <button type="button" class="p-1" data-lang="lv">
+                    <img src="../../assets/img/icons/lv.png" class="w-6 h-6">
+                </button>
+
+                <button type="button" class="p-2" data-mobile-nav-toggle aria-expanded="false"
+                    aria-controls="mobileNavPanel">
+                    <span class="block w-6 h-[2px] bg-fg"></span>
+                    <span class="block w-6 h-[2px] bg-fg mt-1.5"></span>
+                    <span class="block w-6 h-[2px] bg-fg mt-1.5"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <header class="bg-accent">
+        <div class="page-container flex-col text-center items-center py-16 text-bg flex gap-4">
+            <h1 class="text-6xl font-medium">Contact Us</h1>
+            <div class="flex gap-2 text-xs">
+                <a href="../">Home</a>
+                <span>/</span>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="get-in-touch section-py">
+        <div class="page-container">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+                <div>
+                    <h2 class="text-4xl font-medium mb-4">Get in touch</h2>
+                    <p class="text-lg font-medium mb-6">Medexpo Ltd</p>
+
+                    <ul class="space-y-4 text-base">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-location-arrow text-accent mt-1"></i>
+                            <span>
+                                Republikas laukums 3-12<br>
+                                LV-1010 Riga, Latvia
+                            </span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-accent"></i>
+                            <span>Email: info@medexpo.lv</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-accent"></i>
+                            <span>Tel.: +371 26777776</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="flex flex-col gap-4">
+                    <input class="!w-full" type="text" required placeholder="Name*">
+                    <input class="!w-full" type="tel" required placeholder="Phone*">
+                    <input class="!w-full" type="mail" required placeholder="E-mail*">
+                    <textarea class="!w-full" placeholder="Message" required rows="4"></textarea>
+
+                    <div class="flex justify-start">
+                        <button
+                            class="w-fit mx-auto overflow-hidden flex items-stretch bg-accent text-bg rounded-md hover:bg-[#E6352B] transition duration-400 uppercase group font-medium">
+                            <span class="text-lg pl-6 pr-6 py-3">Send</span>
+                            <div class="h-full pr-6 pl-6 py-3 bg-[#E6352B]">
+                                <i
+                                    class="fas fa-chevron-right text-lg transform transition duration-300 group-hover:translate-x-1/2"></i>
+                            </div>
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <iframe loading="lazy" class="w-full h-[40vh]"
+        src="https://maps.google.com/maps?q=republikas%20laukums%203&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+        title="republikas laukums 3" aria-label="republikas laukums 3" data-rocket-lazyload="fitvidscompatible"
+        data-lazy-src="https://maps.google.com/maps?q=republikas%20laukums%203&amp;t=m&amp;z=14&amp;output=embed&amp;iwloc=near"
+        data-ll-status="loaded" class="entered lazyloaded"></iframe>
+
+
+    <footer class="footer section-py bg-fg flex flex-col gap-[52px] text-bg">
+        <div class="page-container">
+            <div class="flex flex-wrap justify-around">
+                <img src="./assets/img/logo.png" class="md:w-[20%] w-[80%] h-fit">
+                <div class="flex flex-col gap-1">
+                    <h2 class="text-xl mb-4 font-medium">Information</h2>
+                    <p>Medexpo SIA</p>
+                    <p>Reg.no. 51203050191</p>
+                    <p>Republikas laukums 3-12</p>
+                    <p>Riga LV-1010, Latvia</p>
+                    <a href="tel:37126777776">Tel.: +371 26777776</a>
+                    <a href="mailto:info@medexpo.lv">Email: info@medexpo.lv</a>
+
+                </div>
+                <div class="flex flex-col gap-1">
+                    <h2 class="text-xl mb-4 font-medium">Quick links</h2>
+                    <a href="./about-us/">About Us</a>
+                    <a href="./become-a-partner/#products">Products</a>
+                    <a href="./privacy-policy/">Privacy Policy</a>
+                    <a href="./terms-and-conditions/">Terms and Conditions</a>
+                </div>
+            </div>
+        </div>
+        <div class="w-full h-px bg-[rgb(120,120,120)]"></div>
+        <div class="page-container adaptive-flex justify-between">
+            <p>© Copyright 2025 Medexpo. All rights reserved. </p>
+            <p>Developed by <a class="underline" href="https://thisSasha.github.io">thisDevSasha</a></p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+    <!-- <script src="../assets/js/.js"></script> -->
+</body>
+
+</html>
